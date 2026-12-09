@@ -1,0 +1,26 @@
+{
+  "headphones": {
+    "product": "https://v3b.fal.media/files/b/0ab5ab6b/r0ROb9Xsb7xtVhV228juQ_wGEqc566.png",
+    "host": "https://v3b.fal.media/files/b/0ab5ab7a/VvBBwh6EonWgURkvwKhHv_gxjod37u.png",
+    "productLocal": "/stills/headphones-product.jpg",
+    "hostLocal": "/stills/headphones-host.jpg"
+  },
+  "toothpaste": {
+    "product": "https://v3b.fal.media/files/b/0ab5ab6e/A-nlITeNI9ZSKx6oRyaP7_pOUmqqYz.png",
+    "host": "https://v3b.fal.media/files/b/0ab5ab7e/0uDkxJ90DWAflNbyGOTWQ_CUreAs8K.png",
+    "productLocal": "/stills/toothpaste-product.jpg",
+    "hostLocal": "/stills/toothpaste-host.jpg"
+  },
+  "chilicrisp": {
+    "product": "https://v3b.fal.media/files/b/0ab5ab71/MD0-Q1nIoG1jlFlaPQ2dw_VDo7sGGh.png",
+    "host": "https://v3b.fal.media/files/b/0ab5ab81/l5TpDUSxU8EKn1JwqerO-_Z8TJfssH.png",
+    "productLocal": "/stills/chilicrisp-product.jpg",
+    "hostLocal": "/stills/chilicrisp-host.jpg"
+  },
+  "matcha": {
+    "product": "https://v3b.fal.media/files/b/0ab5ab72/b8J_AjOWiVcHwHrVsXpNx_MJRYNN2D.png",
+    "host": "https://v3b.fal.media/files/b/0ab5ab85/Qet4m08HHd1e-kU3189ej_aN5MdyDD.png",
+    "productLocal": "/stills/matcha-product.jpg",
+    "hostLocal": "/stills/matcha-host.jpg"
+  }
+}
