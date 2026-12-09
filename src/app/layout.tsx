@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: ";Unperfect",
-  description: "A live shopping feed where every host is AI video, streamed live.",
+  description: "A slop clone of an AI live shopping demo, not of a product.",
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: ";Unperfect" },
 };
 

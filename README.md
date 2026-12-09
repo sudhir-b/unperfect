@@ -1,6 +1,14 @@
 # ;Unperfect
 
-A live shopping feed where every host is AI video, streamed live. Swipe through four hosts selling four made-up products. Type a question, or tap one of the suggested ones, and the host reads it out and answers it on camera.
+A slop clone of a demo, not of a product.
+
+The teaser demo for an AI live shopping app shows AI hosts selling things live and answering viewers' questions as they're typed. This copies what that demo shows, to see how hard that part is. It isn't a serious attempt to build the product, and it isn't meant to become one.
+
+There's no catalogue, no checkout, no recommendations, no sellers and no accounts. There are four hard-coded hosts, four made-up products, and a Buy Now button that tells you nothing was charged. It isn't affiliated with, or endorsed by, the company behind that demo.
+
+## What it does
+
+Swipe through four hosts selling four made-up products. Every host is AI video, streamed live. Type a question, or tap one of the suggested ones, and the host reads it out and answers it on camera.
 
 The hosts are [MiniMax H3 Max Director](https://fal.ai/models/minimax/h3-max/director) sessions on fal: a real-time video model that keeps a person talking from one photo and a running script. A showrunner on OpenAI writes each host's next few seconds as the stream goes.
 
